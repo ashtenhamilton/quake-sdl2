@@ -1,0 +1,13 @@
+# Game data: the owner's own copies. Never in the repository.
+/pak0.pak
+/pak1.pak
+
+# Build output: made again by make.
+/build/
+
+# Where the game runs: links to the pak files, and what the game writes
+# there (config.cfg, saves, screenshots, the OpenGL renderer's mesh caches).
+/run/
+
+# Guides, reviews and screenshots: kept on this machine only.
+/docs/
