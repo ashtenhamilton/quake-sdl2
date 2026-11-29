@@ -276,3 +276,6 @@ void R_RenderDlights (void);
 void R_InitParticles (void);
 void R_ClearParticles (void);
 void R_DrawParticles (void);
+
+void R_InitWaterWarp (void);
+void R_WaterWarp (void);

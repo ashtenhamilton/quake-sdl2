@@ -211,6 +211,7 @@ void R_Init (void)
 
 	R_InitParticles ();
 	R_InitParticleTexture ();
+	R_InitWaterWarp ();
 
 #ifdef GLTEST
 	Test_Init ();

@@ -25,7 +25,7 @@ CFLAGS  := -O2 -g -fcommon -fno-strict-aliasing -fwrapv \
 # Files that belong to one renderer only. Everything else is shared, but is
 # compiled once for each program, because id's headers differ between them.
 GL_ONLY   := gl_draw gl_mesh gl_model gl_refrag gl_rlight gl_rmain gl_rmisc \
-             gl_rsurf gl_screen gl_test gl_warp vid_sdl_gl
+             gl_rsurf gl_screen gl_test gl_warp gl_waterwarp vid_sdl_gl
 SOFT_ONLY := draw d_edge d_fill d_init d_modech d_part d_polyse d_scan d_sky \
              d_sprite d_surf d_vars d_zpoint model nonintel r_aclip r_alias \
              r_bsp r_light r_draw r_efrag r_edge r_misc r_main r_sky r_sprite \

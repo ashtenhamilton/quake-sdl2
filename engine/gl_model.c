@@ -935,7 +935,7 @@ void Mod_LoadLeafs (lump_t *l)
 			out->ambient_sound_level[j] = in->ambient_level[j];
 
 		// gl underwater warp
-		if (out->contents != CONTENTS_EMPTY)
+		if (out->contents != CONTENTS_EMPTY && !r_waterwarp.value)
 		{
 			for (j=0 ; j<out->nummarksurfaces ; j++)
 				out->firstmarksurface[j]->flags |= SURF_UNDERWATER;
